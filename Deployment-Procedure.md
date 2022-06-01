@@ -8,8 +8,11 @@ Steps to update deployment site @ https://nighthawktutoring.tk/
 `
 pip install -r requirements.txt`
 
-`python main.py`
+`sudo systemctl restart Guython.service`
 
+`sudo systemctl status Guython.service`
+
+if there are no errors, then website is ready to go
 2. keyboard interrupt: press ctrl+c (works on mac as well)
 3. go to deployment @ https://nighthawktutoring.tk/ to check whether it updated
 4. if not:
