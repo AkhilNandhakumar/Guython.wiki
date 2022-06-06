@@ -5,8 +5,9 @@ Steps to update deployment site @ https://nighthawktutoring.tk/
 
 `source Guython/bin/activate`
 
-`
-pip install -r requirements.txt`
+`git pull`
+
+`pip install -r requirements.txt`
 
 `sudo systemctl restart Guython.service`
 
